@@ -1,0 +1,96 @@
+import type { GlobalToken } from 'antd/es/theme/interface';
+
+export const getSentCardStyles = (token: GlobalToken) => ({
+  card: {
+    background: token.colorBgContainer,
+    borderRadius: 20,
+    overflow: 'hidden',
+    boxShadow: '0 8px 24px rgba(125, 60, 88, 0.08)',
+    border: `1px solid ${token.colorBorder}`,
+    minWidth: 280,
+    flex: '1 1 280px',
+    maxWidth: 360,
+  },
+  preview: {
+    minHeight: 180,
+  },
+  thankYouPreview: {
+    minHeight: 180,
+    background: '#E86C9A',
+    display: 'flex',
+    flexDirection: 'column' as const,
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 8,
+    padding: token.paddingLG,
+    color: '#fff',
+  },
+  thankYouTitle: {
+    fontFamily: "'Playfair Display', serif",
+    fontSize: 28,
+    fontWeight: 700,
+    letterSpacing: 1,
+  },
+  sentTo: {
+    fontSize: 14,
+    opacity: 0.95,
+  },
+  birthdayPreview: {
+    minHeight: 180,
+    background: '#FCEEF2',
+    display: 'grid',
+    gridTemplateColumns: '1fr auto',
+    alignItems: 'center',
+    gap: token.marginSM,
+    padding: token.paddingMD,
+  },
+  messageLines: {
+    display: 'flex',
+    flexDirection: 'column' as const,
+    gap: 10,
+  },
+  line: {
+    display: 'block',
+    height: 8,
+    borderRadius: 999,
+    background: 'rgba(125, 60, 88, 0.15)',
+  },
+  lineShort: {
+    display: 'block',
+    height: 8,
+    width: '70%',
+    borderRadius: 999,
+    background: 'rgba(125, 60, 88, 0.15)',
+  },
+  meta: {
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    padding: token.paddingMD,
+    gap: token.marginSM,
+  },
+  metaLeft: {
+    display: 'flex',
+    flexDirection: 'column' as const,
+    gap: 4,
+  },
+  timeRow: {
+    display: 'inline-flex',
+    alignItems: 'center',
+    gap: 6,
+    fontSize: 12,
+    color: token.colorTextSecondary,
+  },
+  handle: {
+    fontSize: 13,
+    fontWeight: 600,
+    color: token.colorPrimary,
+  },
+  viewButton: {
+    background: '#EFE6EA',
+    border: 'none',
+    color: token.colorPrimary,
+    fontWeight: 600,
+    borderRadius: 999,
+  },
+});

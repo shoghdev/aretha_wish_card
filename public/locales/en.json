@@ -1,0 +1,66 @@
+{
+  "common": {
+    "brand": "Aratha",
+    "tagline": "Hand-crafted with joy",
+    "copyright": "© 2024 Aratha Inc.",
+    "language": "EN"
+  },
+  "nav": {
+    "create": "Create",
+    "gallery": "Gallery",
+    "about": "About",
+    "giftIdeas": "Gift Ideas"
+  },
+  "footer": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact Us",
+    "sendCard": "Send Card",
+    "download": "Download"
+  },
+  "about": {
+    "badge": "Our Purpose",
+    "title": "Spreading Joy, One Wish at a Time.",
+    "description": "We believe digital greetings shouldn't feel digital. They should feel like a warm hug, a shared laugh, and a hand-crafted moment of magic.",
+    "startWish": "Start Your Wish",
+    "browseGallery": "Browse Gallery"
+  },
+  "gallery": {
+    "title": "Your Sent Cards",
+    "subtitle": "A collection of the joy you've shared with others.",
+    "sentAgo": "Sent {{time}}",
+    "view": "View",
+    "thankYouTitle": "THANK YOU",
+    "sentTo": "Sent to {{name}}",
+    "empty": "You haven't sent any cards yet.",
+    "createFirst": "Create Your First Card"
+  },
+  "create": {
+    "title": "Create Your Wish",
+    "subtitle": "Brighten someone's day with a digital touch of joy.",
+    "fromLabel": "From",
+    "fromPlaceholder": "Your Name",
+    "toLabel": "To",
+    "toPlaceholder": "Recipient's Name",
+    "messageLabel": "Your Message",
+    "messagePlaceholder": "Write a heartwarming message...",
+    "submit": "Create Wish",
+    "validation": {
+      "fromRequired": "Please enter your name",
+      "toRequired": "Please enter the recipient's name",
+      "messageRequired": "Please write a message"
+    }
+  },
+  "preview": {
+    "title": "Your card is ready!",
+    "subtitle": "Review your masterpiece before sending a dash of joy to someone special.",
+    "greeting": "Իմ ծնունդը",
+    "fromLine": "From: {{name}}",
+    "sendCard": "Send Card",
+    "downloadImage": "Download Image",
+    "editDetails": "Edit Card Details",
+    "sampleLine1": "Wishing you a day as wonderful as you are!",
+    "sampleLine2": "May every moment be filled with laughter and love.",
+    "sampleLine3": "Here's to another year of beautiful memories."
+  }
+}
